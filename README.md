@@ -15,4 +15,6 @@ python -m unittest                  # test, senza dataset
 `validazione.py` ed `estrazionedati.py` richiedono il dataset, non incluso, dentro `ASSIGNMENT2`:
 `Images/`, `Annotations/`, `negative/train_neg`, `negative/test_neg` e `split_positive/{train,test,val}_assignment.txt`.
 
+Il rilevatore SVM trova persone alte circa da 65 a 365 pixel. È un modello didattico: su foto diverse da quelle del dataset dà molti falsi allarmi.
+
 I modelli salvati sono stati creati con una versione precedente di scikit-learn: funzionano, ma con un avviso.

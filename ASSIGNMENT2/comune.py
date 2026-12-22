@@ -68,7 +68,7 @@ def non_max_suppression(detections, threshold):
     return picked
 
 
-def detect_pedestrians_svm(model, image, scales=(2, 1, 0.75), step=4, min_score=0.9, overlap=0.1):
+def detect_pedestrians_svm(model, image, scales=(2, 1, 0.75, 0.5, 0.35), step=4, min_score=0.9, overlap=0.1):
     hog = cv2.HOGDescriptor()
     win_w, win_h = FINESTRA
     detections = []
