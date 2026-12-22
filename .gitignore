@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.idea/
+ASSIGNMENT2/Images/
+ASSIGNMENT2/Annotations/
+ASSIGNMENT2/negative/
+ASSIGNMENT2/split_positive/
